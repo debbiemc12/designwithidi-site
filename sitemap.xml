@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://designwithidi.com/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <image:image><image:loc>https://designwithidi.com/images/glass-house.jpg</image:loc></image:image>
+    <image:image><image:loc>https://designwithidi.com/images/campbell-road.jpg</image:loc></image:image>
+    <image:image><image:loc>https://designwithidi.com/images/vaccaro-drive.jpg</image:loc></image:image>
+    <image:image><image:loc>https://designwithidi.com/images/surrey-lane.jpg</image:loc></image:image>
+  </url>
+</urlset>
