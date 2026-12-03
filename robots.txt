@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://designwithidi.com/sitemap.xml
+Sitemap: https://idistaging.com/sitemap.xml
