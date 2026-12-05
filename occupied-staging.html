@@ -216,6 +216,15 @@ footer .eyebrow{display:block;margin-bottom:.8rem}
 .lb.open{display:flex}
 .lb img{max-width:min(1200px,100%);max-height:88vh;border:2px solid var(--gold)}
 .lb button{position:absolute;top:1rem;right:1.4rem;background:none;border:0;color:var(--white);font-size:2.2rem;cursor:pointer;font-family:var(--display)}
+.ba{max-width:1240px;margin:0 auto;padding:6rem clamp(1.25rem,4vw,3rem) 1rem;text-align:center}
+.ba h2{font-size:clamp(2rem,4.8vw,3.4rem);margin:1.2rem 0}
+.ba p{max-width:660px;margin:0 auto;color:var(--text)}
+.ba-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:2.4rem}
+.ba-pair figure{position:relative;margin:0;border:2px solid var(--gold)}
+.ba-pair img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block}
+.ba-tag{position:absolute;top:12px;left:12px;background:var(--ink);color:var(--text);font-size:.72rem;letter-spacing:.25em;text-transform:uppercase;padding:.45rem .8rem}
+.ba-tag.gold{background:var(--gold);color:var(--ink)}
+@media(max-width:700px){.ba-pair{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -430,6 +439,16 @@ footer .eyebrow{display:block;margin-bottom:.8rem}
   <p>Thinking about staging a lived-in home?</p>
   <a class="btn solid" href="#quick-connect">Schedule a Complimentary Quick Connect</a>
 </div>
+
+<section class="ba rv" id="before-after">
+  <div class="eyebrow">Before &amp; After</div>
+  <h2 class="display">Same Home. Same Family. Different Story.</h2>
+  <p>The sellers were still living here. We kept their dining table and brought in a rug, velvet seating, counter stools and styling from our own inventory, so buyers saw space and light instead of daily life.</p>
+  <div class="ba-pair">
+    <figure><span class="ba-tag">Before</span><img loading="lazy" src="images/occupied/ba-before-kitchen.jpg" alt="Occupied apartment kitchen and dining area before staging"></figure>
+    <figure><span class="ba-tag gold">After</span><img loading="lazy" src="images/occupied/ba-after-kitchen.jpg" alt="Same kitchen and dining area after occupied staging with shag rug, velvet chairs and sheepskin counter stools"></figure>
+  </div>
+</section>
 
 <section class="about" id="what">
   <div class="head rv">
