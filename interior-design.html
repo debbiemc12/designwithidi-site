@@ -252,6 +252,13 @@ footer .eyebrow{display:block;margin-bottom:.8rem}
 .gal.port-grid figure{break-inside:avoid;margin:0 0 14px;background:#fff;border:2px solid var(--gold)}
 .gal.port-grid img{height:auto}
 .gal.port-grid figcaption{background:var(--ink);color:var(--text);font-size:.82rem;letter-spacing:.06em;padding:.7rem .9rem}
+.hob{margin-top:4rem;text-align:center}
+.hob h3{font-size:clamp(1.8rem,4vw,2.8rem);margin:1rem 0}
+.gal.hob-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:2.2rem}
+.gal.hob-grid figure{margin:0;border:2px solid var(--gold)}
+.gal.hob-grid img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block}
+.gal.hob-grid figcaption{background:var(--ink);color:var(--text);font-size:.82rem;letter-spacing:.06em;padding:.7rem .9rem;text-align:left}
+@media(max-width:700px){.gal.hob-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -304,6 +311,17 @@ footer .eyebrow{display:block;margin-bottom:.8rem}
     <hr class="rule">
     <p class="port-sub">Every project is drawn to scale first: floor plans, 3D models, elevations and finish schedules, before a single piece is ordered.</p>
   </div>
+  <div class="hob rv">
+    <div class="eyebrow">Featured Project</div>
+    <h3 class="display">Hoboken Loft</h3>
+    <p class="port-sub">A full interior design for a Hoboken loft: backlit round mirrors, chevron and Carrara marble, black-framed glass and warm brass accents, planned and specified from the first drawing to the final styling.</p>
+    <div class="gal hob-grid">
+      <figure><img loading="lazy" src="images/design/hoboken-bath.jpg" alt="Hoboken loft bathroom with backlit round mirror, chevron marble and floating white vanity"><figcaption>Bath: chevron marble &amp; backlit mirror</figcaption></figure>
+      <figure><img loading="lazy" src="images/design/hoboken-shower.jpg" alt="Black-framed glass shower with Carrara marble subway tile"><figcaption>Black-framed glass shower</figcaption></figure>
+      <figure><img loading="lazy" src="images/design/hoboken-entry.jpg" alt="Entry with gold sunburst mirror over a glass and brass console"><figcaption>Entry: sunburst mirror &amp; brass console</figcaption></figure>
+    </div>
+  </div>
+  <div class="eyebrow plans-lbl rv" style="text-align:center;margin-top:5rem">Plans, Models &amp; Specs</div>
   <div class="gal port-grid rv">
     <figure><img loading="lazy" src="images/design/3d-kitchen-dining.jpg" alt="3D model: kitchen and dining with custom millwork"><figcaption>Kitchen &amp; dining, modeled in 3D</figcaption></figure>
     <figure><img loading="lazy" src="images/design/3d-apartment-plan.jpg" alt="3D floor plan of a full apartment furnished to scale"><figcaption>Full-residence furniture plan</figcaption></figure>
