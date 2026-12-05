@@ -89,31 +89,45 @@ img{display:block;max-width:100%}
 .nav{position:fixed;inset:0 0 auto;z-index:10;transition:background .4s,box-shadow .4s}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:20px}
 .nav img{height:30px;width:auto}
+.nav .home{transition:opacity .4s}
+.nav:not(.solid):not(.open) .home{opacity:0;pointer-events:none}
 .nav .logo-dark{display:none}
-.nav ul{display:flex;gap:clamp(16px,3vw,36px);list-style:none;margin:0;padding:0}
-.nav ul a{font:400 12px Jost,sans-serif;letter-spacing:.24em;text-transform:uppercase;text-decoration:none;color:#fff;padding:12px 0}
-.nav.solid{background:rgba(245,242,236,.96);box-shadow:0 1px 0 var(--line)}
-.nav.solid ul a{color:var(--ink)}
-.nav.solid .logo-light{display:none}.nav.solid .logo-dark{display:block}
-.nav ul a.navcta{border:1px solid currentColor;padding:12px 18px}
-.nav ul a.navcta:hover{background:#f5f2ec;color:var(--ink)}
-.nav.solid ul a.navcta{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.nav ul a{white-space:nowrap}
-@media(max-width:1180px){.nav ul{gap:16px}.nav ul a{letter-spacing:.16em}}
-@media(max-width:980px){.nav ul .opt{display:none}}
-@media(max-width:520px){.nav ul{gap:12px}.nav ul a{font-size:11px;letter-spacing:.12em}.nav ul a.navcta{padding:10px 12px}}
+.nav .right{display:flex;align-items:center;gap:clamp(12px,2vw,24px)}
+.nav .navcta{font:400 12px Jost,sans-serif;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;color:#fff;border:1px solid currentColor;padding:12px 18px;white-space:nowrap}
+.nav .navcta:hover{background:#f5f2ec;color:var(--ink)}
+.nav .menubtn{display:flex;align-items:center;gap:10px;min-height:44px;background:none;border:0;color:#fff;font:400 12px Jost,sans-serif;letter-spacing:.2em;text-transform:uppercase;cursor:pointer;padding:0 4px}
+.nav .bars{position:relative;width:22px;height:12px}
+.nav .bars i{position:absolute;left:0;right:0;height:1px;background:currentColor;transition:transform .3s,top .3s}
+.nav .bars i:first-child{top:0}.nav .bars i:last-child{top:11px}
+.nav.open .bars i:first-child{top:6px;transform:rotate(45deg)}.nav.open .bars i:last-child{top:6px;transform:rotate(-45deg)}
+.nav.solid,.nav.open{background:rgba(245,242,236,.97);box-shadow:0 1px 0 var(--line)}
+.nav.solid .navcta,.nav.open .navcta{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.nav.solid .menubtn,.nav.open .menubtn{color:var(--ink)}
+.nav.solid .logo-light,.nav.open .logo-light{display:none}.nav.solid .logo-dark,.nav.open .logo-dark{display:block}
+.nav .panel{display:none;border-top:1px solid var(--line);background:rgba(245,242,236,.98)}
+.nav.open .panel{display:block}
+.nav .panel ul{list-style:none;margin:0 auto;padding-top:18px;padding-bottom:28px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 32px}
+.nav .panel a{display:block;padding:14px 0;border-bottom:1px solid var(--line);font:400 13px Jost,sans-serif;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;color:var(--ink)}
+.nav .panel a:hover{color:var(--mute)}
+@media(max-width:760px){.nav .panel ul{grid-template-columns:minmax(0,1fr)}.nav .menubtn .lbl{display:none}}
+@media(max-width:400px){.nav .navcta{padding:10px 12px;letter-spacing:.14em;font-size:11px}}
 </style>
 <nav class="nav" id="nav">
   <div class="wrap">
-    <a href="#top" aria-label="IDI home"><img class="logo-light" src="images/idi-logo.png" alt="IDI" width="38" height="30"><img class="logo-dark" src="images/idi-logo.png" alt="IDI" width="38" height="30" style="filter:brightness(.18)"></a>
-    <ul>
-      <li class="opt"><a href="#designer">About</a></li>
-      <li class="opt"><a href="#services">Services</a></li>
-      <li class="opt"><a href="#bergen-county">Bergen County</a></li>
-      <li><a href="/occupied-staging">Results</a></li>
+    <a class="home" href="#top" aria-label="IDI home"><img class="logo-light" src="images/idi-logo.png" alt="IDI" width="38" height="30"><img class="logo-dark" src="images/idi-logo.png" alt="IDI" width="38" height="30" style="filter:brightness(.18)"></a>
+    <div class="right">
+      <a class="navcta" href="#contact">Contact now</a>
+      <button class="menubtn" id="menubtn" aria-expanded="false" aria-controls="navpanel"><span class="lbl">Menu</span><span class="bars" aria-hidden="true"><i></i><i></i></span><span class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Open menu</span></button>
+    </div>
+  </div>
+  <div class="panel" id="navpanel">
+    <ul class="wrap" style="height:auto;display:grid">
+      <li><a href="#designer">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="/occupied-staging">Occupied Staging</a></li>
       <li><a href="#portfolio">Portfolio</a></li>
-      <li class="opt"><a href="#testimonials">Reviews</a></li>
-      <li><a class="navcta" href="#contact">Contact now</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#bergen-county">Bergen County</a></li>
     </ul>
   </div>
 </nav>
@@ -396,6 +410,12 @@ footer img{height:22px;width:auto;opacity:.8}
   const nav=document.getElementById('nav');
   const onScroll=()=>nav.classList.toggle('solid',window.scrollY>window.innerHeight*0.6);
   window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+  const mb=document.getElementById('menubtn');
+  const setOpen=o=>{nav.classList.toggle('open',o);mb.setAttribute('aria-expanded',o);};
+  mb.addEventListener('click',()=>setOpen(!nav.classList.contains('open')));
+  nav.querySelectorAll('.panel a').forEach(a=>a.addEventListener('click',()=>setOpen(false)));
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')setOpen(false);});
+  document.addEventListener('click',e=>{if(!nav.contains(e.target))setOpen(false);});
   document.getElementById('yr').textContent=new Date().getFullYear();
 }
 </script>
