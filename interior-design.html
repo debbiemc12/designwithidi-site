@@ -270,6 +270,9 @@ footer .eyebrow{display:block;margin-bottom:.8rem}
 .gal.hob-row.tall img{aspect-ratio:3/4}
 .gal.hob-row figcaption{background:var(--ink);color:var(--text);font-size:.8rem;letter-spacing:.06em;padding:.6rem .8rem;text-align:left}
 @media(max-width:760px){.gal.hob-row.c4,.gal.hob-row.c3{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.gal.hob-row.c3 figure:last-child{grid-column:1/3}.gal.hob-row.c3:not(.tall) figure:last-child img{aspect-ratio:16/10}}
+.qc-direct{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:1.4rem}
+.qc-btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;background:var(--gold);color:var(--ink);text-decoration:none;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem}
+.qc-btn.alt{background:transparent;color:var(--gold);border:1px solid var(--gold)}
 </style>
 </head>
 <body>
@@ -408,29 +411,11 @@ footer .eyebrow{display:block;margin-bottom:.8rem}
   <a class="phone" href="tel:+12014580028">(201) 458-0028</a>
   <div class="qc" id="quick-connect">
     <h3 class="display">Schedule a Complimentary Quick Connect</h3>
-    <p class="qc-sub">A short call or Zoom to discuss your project.</p>
-    <form id="qcForm" action="https://formsubmit.co/info@idistaging.com" method="POST">
-      <input type="hidden" name="_subject" value="Quick Connect request (design) — idistaging.com">
-      <input type="hidden" name="_template" value="table">
-      <input type="hidden" name="_next" value="https://idistaging.com/interior-design#thanks">
-      <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off">
-      <div class="row">
-        <input name="Name" required autocomplete="name" placeholder="Name" aria-label="Name">
-        <input type="email" name="Email" required autocomplete="email" placeholder="Email" aria-label="Email">
-      </div>
-      <div class="row">
-        <input type="tel" name="Phone" autocomplete="tel" placeholder="Phone" aria-label="Phone">
-        <input name="Property" placeholder="Property town" aria-label="Property town">
-      </div>
-      <textarea name="Project" rows="3" placeholder="A few words about your project" aria-label="About your project"></textarea>
-      <fieldset>
-        <legend class="sr">Connect by</legend>
-        <label class="opt"><input type="radio" name="Connect by" value="Phone call" checked> Call</label>
-        <label class="opt"><input type="radio" name="Connect by" value="Zoom"> Zoom</label>
-      </fieldset>
-      <button class="btn solid" type="submit">Request a Quick Connect</button>
-      <p class="qc-msg" id="qcMsg" role="status" aria-live="polite"></p>
-    </form>
+    <p class="qc-sub">A short call or Zoom to discuss your project. Call or text to schedule.</p>
+    <div class="qc-direct">
+      <a class="qc-btn" href="tel:+12014580028">Call 201.458.0028</a>
+      <a class="qc-btn alt" href="sms:+12014580028&amp;body=Hi%20Debbie%2C%20I%27d%20like%20to%20schedule%20a%20Quick%20Connect%20about%20my%20project.">Text to schedule</a>
+    </div>
   </div>
   <div class="eyebrow sig">IDI Staging &amp; Design Studio</div>
 </section>
@@ -442,31 +427,6 @@ footer .eyebrow{display:block;margin-bottom:.8rem}
 
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer"><button aria-label="Close">×</button><img alt=""></div>
 
-<script>
-(function(){
-  var els=document.querySelectorAll('.rv');
-  if('IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.1});
-    els.forEach(function(el){io.observe(el);});
-  } else els.forEach(function(el){el.classList.add('in');});
-  var lb=document.getElementById('lb'),li=lb.querySelector('img');
-  document.querySelectorAll('.gal figure').forEach(function(f){
-    f.addEventListener('click',function(){var i=f.querySelector('img');li.src=i.src;li.alt=i.alt;lb.classList.add('open');});
-  });
-  function close(){lb.classList.remove('open');}
-  lb.addEventListener('click',close);
-  document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
-  var f=document.getElementById('qcForm'),m=document.getElementById('qcMsg');
-  if(location.hash==='#thanks'){m.textContent='Thank you! Your request was sent. We’ll reach out to set up your Quick Connect.';document.getElementById('quick-connect').scrollIntoView();}
-  if(f&&window.fetch){f.addEventListener('submit',function(e){
-    e.preventDefault();var b=f.querySelector('button');b.disabled=true;m.textContent='Sending…';
-    fetch('https://formsubmit.co/ajax/info@idistaging.com',{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)})
-    .then(function(r){return r.json().catch(function(){return {};}).then(function(d){if(!r.ok||d.success==='false'||d.success===false){throw new Error(d.message||'');}});})
-    .then(function(){f.reset();m.textContent='Thank you! Your request was sent. We’ll reach out to set up your Quick Connect.';})
-    .catch(function(err){var t=err&&err.message?err.message+' ':'';m.textContent=t+'If this keeps happening, please email info@idistaging.com or call 201.458.0028.';})
-    .finally(function(){b.disabled=false;});
-  });}
-})();
-</script>
+
 </body>
 </html>
