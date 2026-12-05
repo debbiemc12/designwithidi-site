@@ -107,7 +107,8 @@ html{scroll-padding-top:84px}
 .qc-alt{text-align:center;margin-top:1.6rem;font-size:.92rem;color:var(--mute)}
 .qc-alt a{color:var(--gold)}
 
-.inv .tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:2.4rem auto 0;max-width:900px}
+.inv .tiers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:2.4rem auto 0;max-width:1080px}
+@media(max-width:980px){.inv .tiers{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .inv .tiers div{background:var(--ink);padding:1.8rem 1.2rem}
 .inv .tiers h4{font-weight:600;font-size:.78rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
 .inv .tiers p{margin-top:.8rem;font-family:var(--display);font-size:1.15rem;line-height:1.5;color:var(--white)}
@@ -289,7 +290,8 @@ footer .eyebrow{display:block;margin-bottom:.8rem}
     <div class="eyebrow">A Full Warehouse of Inventory</div>
     <h2 class="display">The Best Collections of In-Stock, Style-Driven Inventory to Select From</h2>
     <div class="tiers">
-      <div><h4>Luxury</h4><p>Caracole<br>Four Hands<br>Bernhardt<br>Lee Industries<br>Vanguard<br>Arteriors<br>Interlude Home</p></div>
+      <div><h4>Luxury Furniture</h4><p>Caracole<br>Four Hands<br>Bernhardt<br>Lee Industries<br>Vanguard</p></div>
+      <div><h4>Luxury Accents</h4><p>Arteriors<br>Interlude Home<br>Jonathan Adler</p></div>
       <div><h4>Elevated</h4><p>Restoration Hardware<br>Pottery Barn<br>CB2<br>West Elm</p></div>
       <div><h4>Modern Accents</h4><p>TOV<br>Modway</p></div>
     </div>
