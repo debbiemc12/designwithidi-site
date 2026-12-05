@@ -550,9 +550,9 @@ footer .eyebrow{display:block;margin-bottom:.8rem}
   if(f&&window.fetch){f.addEventListener('submit',function(e){
     e.preventDefault();var b=f.querySelector('button');b.disabled=true;m.textContent='Sending…';
     fetch('https://formsubmit.co/ajax/info@idistaging.com',{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)})
-    .then(function(r){return r.json().then(function(d){if(!r.ok||d.success==='false'||d.success===false)throw 0;});})
+    .then(function(r){return r.json().catch(function(){return {};}).then(function(d){if(!r.ok||d.success==='false'||d.success===false){throw new Error(d.message||'');}});})
     .then(function(){f.reset();m.textContent='Thank you! Your request was sent. We’ll reach out to set up your Quick Connect.';})
-    .catch(function(){m.textContent='Something went wrong. Please email info@idistaging.com or call 201.458.0028.';})
+    .catch(function(err){var t=err&&err.message?err.message+' ':'';m.textContent=t+'If this keeps happening, please email info@idistaging.com or call 201.458.0028.';})
     .finally(function(){b.disabled=false;});
   });}
 })();
