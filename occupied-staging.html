@@ -79,6 +79,33 @@ a{color:inherit}
 @media (max-width:640px){.cmp{grid-template-columns:1fr}}
 
 .about .head p.spec{font-family:var(--display);font-size:clamp(1.3rem,2.6vw,1.7rem);color:var(--gold);line-height:1.35;margin-top:2rem}
+html{scroll-padding-top:84px}
+.bar .brand{white-space:nowrap}
+@media(max-width:600px){.bar .brand{font-size:.95rem}.bar nav a.cta{padding:.55rem .8rem;letter-spacing:.14em}}
+/* quick connect */
+.qc-band{text-align:center;padding:4.5rem 1.5rem;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--ink-2)}
+.qc-band p{font-family:var(--display);font-size:clamp(1.5rem,3.4vw,2.2rem);margin-bottom:1.6rem}
+.qc{max-width:720px;margin:4.5rem auto 0;text-align:left;border:1px solid var(--gold);padding:clamp(1.6rem,4vw,3rem)}
+.qc h3{font-size:clamp(1.6rem,3.6vw,2.4rem);text-align:center}
+.qc .qc-sub{text-align:center;margin:1rem auto 2rem;max-width:520px;font-size:1rem;line-height:1.6}
+.qc form{display:grid;gap:1.1rem}
+.qc .row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.1rem}
+@media(max-width:600px){.qc .row{grid-template-columns:minmax(0,1fr)}}
+.qc label{display:flex;flex-direction:column;gap:.45rem;font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.qc input,.qc select,.qc textarea{font:400 16px var(--sans);color:var(--white);background:#000;border:1px solid var(--line);padding:.85rem .9rem;letter-spacing:0;text-transform:none;border-radius:0;width:100%}
+.qc select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--gold) 50%),linear-gradient(135deg,var(--gold) 50%,transparent 50%);background-position:calc(100% - 18px) 50%,calc(100% - 13px) 50%;background-size:5px 5px;background-repeat:no-repeat}
+.qc input:focus,.qc select:focus,.qc textarea:focus{outline:none;border-color:var(--gold)}
+.qc input::placeholder,.qc textarea::placeholder{color:var(--dim)}
+.qc fieldset{border:0;display:flex;gap:1.6rem;align-items:center;flex-wrap:wrap;padding:0;margin:0}
+.qc legend{font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);padding:0;margin-bottom:.2rem;width:100%}
+.qc label.opt{flex-direction:row;align-items:center;gap:.5rem;color:var(--text);font-size:1rem;letter-spacing:0;text-transform:none;min-height:44px}
+.qc label.opt input{width:18px;height:18px;accent-color:var(--gold)}
+.qc button{justify-self:center;margin-top:.6rem;cursor:pointer;font-family:var(--sans)}
+.qc .hp{position:absolute;left:-9999px}
+.qc-msg{text-align:center;color:var(--gold);min-height:1.4em;font-size:1rem}
+.qc-alt{text-align:center;margin-top:1.6rem;font-size:.92rem;color:var(--mute)}
+.qc-alt a{color:var(--gold)}
+
 /* inventory */
 .inv{margin-top:6rem;text-align:center;border:1px solid var(--line);padding:4rem 1.5rem}
 .inv h2{font-size:clamp(1.7rem,3.6vw,2.6rem);margin:1.2rem auto 0;max-width:820px;line-height:1.12}
@@ -187,7 +214,7 @@ footer .eyebrow{display:block;margin-bottom:.8rem}
     <a href="#results">Results</a>
     <a href="#what">The Process</a>
     <a href="/#services">Services</a>
-    <a class="cta" href="tel:+12014580028">201.458.0028</a>
+    <a class="cta" href="#quick-connect">Quick Connect</a>
   </nav>
 </header>
 
@@ -386,6 +413,11 @@ footer .eyebrow{display:block;margin-bottom:.8rem}
 
 </div>
 
+<div class="qc-band rv">
+  <p>Thinking about staging a lived-in home?</p>
+  <a class="btn solid" href="#quick-connect">Schedule a Complimentary Quick Connect</a>
+</div>
+
 <section class="about" id="what">
   <div class="head rv">
     <div class="eyebrow">Occupied Staging | Furniture, Art &amp; Styling</div>
@@ -449,9 +481,45 @@ footer .eyebrow{display:block;margin-bottom:.8rem}
   <p>Strategic occupied staging.<br>Curated furniture, artwork &amp; styling.<br>Designed to maximize market appeal.</p>
   <p class="svc">Staging consultations &amp; full-service staging packages.</p>
   <a class="phone" href="tel:+12014580028">(201) 458-0028</a>
-  <div class="btns">
-    <a class="btn solid" href="/#contact">Book a consultation</a>
-    <a class="btn ghost" href="mailto:info@idistaging.com">info@idistaging.com</a>
+  <div class="qc" id="quick-connect">
+    <h3 class="display">Schedule a Complimentary Quick Connect</h3>
+    <p class="qc-sub">A short call or Zoom to discuss your project. Tell us a little about the home and we’ll reach out to set a time.</p>
+    <form id="qcForm" action="https://formsubmit.co/info@idistaging.com" method="POST">
+      <input type="hidden" name="_subject" value="Quick Connect request — idistaging.com">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_next" value="https://idistaging.com/occupied-staging#thanks">
+      <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off">
+      <div class="row">
+        <label>Name<input name="Name" required autocomplete="name"></label>
+        <label>Email<input type="email" name="Email" required autocomplete="email"></label>
+      </div>
+      <div class="row">
+        <label>Phone<input type="tel" name="Phone" autocomplete="tel"></label>
+        <label>I am a
+          <select name="Role" required>
+            <option value="">Select</option><option>Real estate agent</option><option>Homeowner</option><option>Developer / builder</option><option>Other</option>
+          </select>
+        </label>
+      </div>
+      <div class="row">
+        <label>Property town or address<input name="Property"></label>
+        <label>The home is
+          <select name="Occupancy">
+            <option value="">Select</option><option>Occupied (lived in)</option><option>Vacant</option><option>Not sure yet</option>
+          </select>
+        </label>
+      </div>
+      <fieldset>
+        <legend>Connect by</legend>
+        <label class="opt"><input type="radio" name="Connect by" value="Phone call" checked> Phone call</label>
+        <label class="opt"><input type="radio" name="Connect by" value="Zoom"> Zoom</label>
+      </fieldset>
+      <label>Best days / times<input name="Best times" placeholder="Weekday mornings, Tuesday after 2pm…"></label>
+      <label>Tell us about your project<textarea name="Project" rows="4" placeholder="Listing date, size of home, rooms you’d like staged…"></textarea></label>
+      <button class="btn solid" type="submit">Request my Quick Connect</button>
+      <p class="qc-msg" id="qcMsg" role="status" aria-live="polite"></p>
+    </form>
+    <p class="qc-alt">Prefer to reach out directly? <a href="mailto:info@idistaging.com">info@idistaging.com</a> · <a href="tel:+12014580028">201.458.0028</a></p>
   </div>
   <div class="eyebrow sig">IDI Staging &amp; Design Studio</div>
 </section>
@@ -477,6 +545,16 @@ footer .eyebrow{display:block;margin-bottom:.8rem}
   function close(){lb.classList.remove('open');}
   lb.addEventListener('click',close);
   document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+  var f=document.getElementById('qcForm'),m=document.getElementById('qcMsg');
+  if(location.hash==='#thanks'){m.textContent='Thank you! Your request was sent. We’ll reach out to set up your Quick Connect.';document.getElementById('quick-connect').scrollIntoView();}
+  if(f&&window.fetch){f.addEventListener('submit',function(e){
+    e.preventDefault();var b=f.querySelector('button');b.disabled=true;m.textContent='Sending…';
+    fetch('https://formsubmit.co/ajax/info@idistaging.com',{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)})
+    .then(function(r){return r.json().then(function(d){if(!r.ok||d.success==='false'||d.success===false)throw 0;});})
+    .then(function(){f.reset();m.textContent='Thank you! Your request was sent. We’ll reach out to set up your Quick Connect.';})
+    .catch(function(){m.textContent='Something went wrong. Please email info@idistaging.com or call 201.458.0028.';})
+    .finally(function(){b.disabled=false;});
+  });}
 })();
 </script>
 </body>
