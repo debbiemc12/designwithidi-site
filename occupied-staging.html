@@ -244,6 +244,15 @@ footer .eyebrow{display:block;margin-bottom:.8rem}
 .ba-pair.r43 img{aspect-ratio:4/3}
 .hb-lbl{font-size:.75rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin:2.6rem 0 1rem;text-align:left}
 .nyc-reel .ba-pair{margin-top:0}
+.vac{max-width:1240px;margin:0 auto;padding:6rem clamp(1.25rem,4vw,3rem) 1rem;text-align:center}
+.vac h2{font-size:clamp(2.2rem,5.5vw,4rem);margin-top:1.2rem}
+.vac-price{font-family:var(--display);color:var(--gold);font-size:clamp(1.6rem,3.6vw,2.4rem);margin-top:.4rem}
+.vac p{max-width:680px;margin:0 auto;color:var(--text)}
+.gal.vac-grid{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr);gap:14px;margin-top:2.4rem;text-align:left}
+.gal.vac-grid figure{margin:0;border:2px solid var(--gold);display:flex;flex-direction:column}
+.gal.vac-grid img{width:100%;flex:1;min-height:0;height:100%;object-fit:cover;display:block}
+.gal.vac-grid figcaption{background:var(--ink);color:var(--text);font-size:.8rem;letter-spacing:.06em;padding:.6rem .8rem}
+@media(max-width:700px){.gal.vac-grid{grid-template-columns:1fr}.gal.vac-grid figure:last-child img{aspect-ratio:3/4}}
 </style>
 </head>
 <body>
@@ -459,6 +468,18 @@ footer .eyebrow{display:block;margin-bottom:.8rem}
   <p>Thinking about staging a lived-in home?</p>
   <a class="btn solid" href="#quick-connect">Schedule a Complimentary Quick Connect</a>
 </div>
+
+<section class="vac rv" id="vaccaro">
+  <div class="eyebrow">Featured Occupied Staging · Cresskill, NJ</div>
+  <h2 class="display">184 Vaccaro Drive</h2>
+  <div class="vac-price">Sold for approx. $4.94M</div>
+  <hr class="rule">
+  <p>A lived-in Cresskill residence, staged around the family's own pieces and layered with ours: sculptural seating, shag and faux fur, black-and-cream accents and a glass console beneath the iron stair.</p>
+  <div class="gal vac-grid">
+    <figure><img loading="lazy" src="images/vaccaro-drive.jpg" alt="Occupied staging of a great room with coffered ceiling and tufted sofas, 184 Vaccaro Drive, Cresskill NJ"><figcaption>Great room</figcaption></figure>
+    <figure><img loading="lazy" src="images/occupied/vaccaro-stair.jpg" alt="Glass console with black vases and velvet ottoman beneath an iron staircase, Cresskill NJ"><figcaption>Stair vignette</figcaption></figure>
+  </div>
+</section>
 
 <section class="ues rv" id="nyc">
   <div class="eyebrow">Featured Occupied Staging · New York City</div>
