@@ -209,6 +209,9 @@ footer .eyebrow{display:block;margin-bottom:.8rem}
 .reel .frame{width:100%;max-width:420px;border:1px solid var(--gold);padding:10px;background:#000}
 .reel .instagram-media{margin:0!important;min-width:0!important;width:100%!important;max-width:100%!important}
 .reel-cap{text-align:center;margin-top:2rem}
+.gal.alp{grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);grid-template-rows:1fr 1fr;aspect-ratio:16/8.2}
+.gal.alp .a1{grid-column:1;grid-row:1}.gal.alp .a2{grid-column:1;grid-row:2}.gal.alp .a3{grid-column:2;grid-row:1/3}.gal.alp .a4{grid-column:3;grid-row:1/3}
+@media(max-width:760px){.gal.alp{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto;aspect-ratio:auto}.gal.alp .a1,.gal.alp .a2{grid-column:1/3;grid-row:auto;aspect-ratio:4/3}.gal.alp .a3,.gal.alp .a4{grid-column:auto;grid-row:auto;aspect-ratio:3/4}}
 .cross{text-align:center;padding:5rem 1.5rem;border-top:1px solid var(--line)}
 .cross p{font-family:var(--display);font-size:clamp(1.4rem,3vw,2rem);margin-bottom:1.4rem}
 </style>
@@ -218,7 +221,7 @@ footer .eyebrow{display:block;margin-bottom:.8rem}
 <header class="bar">
   <a class="brand" href="/">IDI <span>·</span> Staging &amp; Design</a>
   <nav>
-    <a href="#featured">Featured</a>
+    <a href="#featured">Projects</a>
     <a href="/occupied-staging">Occupied Staging</a>
     <a href="/#services">Services</a>
     <a class="cta" href="#quick-connect">Quick Connect</a>
@@ -246,6 +249,22 @@ footer .eyebrow{display:block;margin-bottom:.8rem}
     <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DZ3eeZ6A1Oh/" data-instgrm-version="14">
       <a href="https://www.instagram.com/reel/DZ3eeZ6A1Oh/" style="color:#d8c3a0">Watch the Bernardsville reel on Instagram</a>
     </blockquote>
+  </div>
+</div>
+
+<section class="res-head rv">
+  <div class="eyebrow">Featured Vacant Staging</div>
+  <h2 class="display">Alpine, NJ</h2>
+  <hr class="rule">
+  <p>Luxury vacant staging, furnished room by room.</p>
+</section>
+
+<div class="listings">
+  <div class="gal alp rv">
+    <figure class="a1"><img loading="lazy" src="images/vacant/alpine-living.jpg" alt="Vacant staging of a living room with onyx fireplace wall, Alpine NJ"></figure>
+    <figure class="a2"><img loading="lazy" src="images/vacant/alpine-dining.jpg" alt="Staged dining room with boucle chairs, Alpine NJ"></figure>
+    <figure class="a3"><img loading="lazy" src="images/vacant/alpine-closet.jpg" alt="Styled walk-in closet with glass cabinetry, Alpine NJ"></figure>
+    <figure class="a4"><img loading="lazy" src="images/vacant/alpine-sitting.jpg" alt="Staged sitting room with white sectional and marble table, Alpine NJ"></figure>
   </div>
 </div>
 
