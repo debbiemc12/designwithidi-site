@@ -259,6 +259,15 @@ footer .eyebrow{display:block;margin-bottom:.8rem}
 .gal.hob-grid img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block}
 .gal.hob-grid figcaption{background:var(--ink);color:var(--text);font-size:.82rem;letter-spacing:.06em;padding:.7rem .9rem;text-align:left}
 @media(max-width:700px){.gal.hob-grid{grid-template-columns:1fr}}
+.hob-lbl{font-size:.75rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin:2.6rem 0 1rem;text-align:left}
+.gal.hob-row{display:grid;gap:14px}
+.gal.hob-row.c4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.gal.hob-row.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.gal.hob-row figure{margin:0;border:2px solid var(--gold)}
+.gal.hob-row img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.gal.hob-row.c4:last-of-type img{aspect-ratio:3/4}
+.gal.hob-row figcaption{background:var(--ink);color:var(--text);font-size:.8rem;letter-spacing:.06em;padding:.6rem .8rem;text-align:left}
+@media(max-width:760px){.gal.hob-row.c4,.gal.hob-row.c3{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.gal.hob-row.c3 figure:last-child{grid-column:1/3}}
 </style>
 </head>
 <body>
@@ -314,11 +323,26 @@ footer .eyebrow{display:block;margin-bottom:.8rem}
   <div class="hob rv">
     <div class="eyebrow">Featured Project</div>
     <h3 class="display">Hoboken Loft</h3>
-    <p class="port-sub">A full interior design for a Hoboken loft: backlit round mirrors, chevron and Carrara marble, black-framed glass and warm brass accents, planned and specified from the first drawing to the final styling.</p>
-    <div class="gal hob-grid">
-      <figure><img loading="lazy" src="images/design/hoboken-bath.jpg" alt="Hoboken loft bathroom with backlit round mirror, chevron marble and floating white vanity"><figcaption>Bath: chevron marble &amp; backlit mirror</figcaption></figure>
-      <figure><img loading="lazy" src="images/design/hoboken-shower.jpg" alt="Black-framed glass shower with Carrara marble subway tile"><figcaption>Black-framed glass shower</figcaption></figure>
-      <figure><img loading="lazy" src="images/design/hoboken-entry.jpg" alt="Entry with gold sunburst mirror over a glass and brass console"><figcaption>Entry: sunburst mirror &amp; brass console</figcaption></figure>
+    <p class="port-sub">A full interior redesign of a Hoboken loft, from the original space to a 3D-modeled plan to the finished home: black cabinetry, backlit mirrors, chevron and Carrara marble, black-framed glass and warm brass accents.</p>
+    <div class="hob-lbl">Before</div>
+    <div class="gal hob-row c4">
+      <figure><img loading="lazy" src="images/design/hoboken-before-kitchen.jpg" alt="Hoboken loft kitchen before the redesign"><figcaption>Kitchen</figcaption></figure>
+      <figure><img loading="lazy" src="images/design/hoboken-before-living.jpg" alt="Hoboken loft living room before the redesign"><figcaption>Living room</figcaption></figure>
+      <figure><img loading="lazy" src="images/design/hoboken-before-bath.jpg" alt="Hoboken loft bathroom before the redesign"><figcaption>Bath</figcaption></figure>
+      <figure><img loading="lazy" src="images/design/hoboken-before-bedroom.jpg" alt="Hoboken loft bedroom before the redesign"><figcaption>Bedroom</figcaption></figure>
+    </div>
+    <div class="hob-lbl">The Plan</div>
+    <div class="gal hob-row c3">
+      <figure><img loading="lazy" src="images/design/hoboken-3d-overview.jpg" alt="3D model of the full Hoboken loft layout"><figcaption>3D model: full layout</figcaption></figure>
+      <figure><img loading="lazy" src="images/design/hoboken-3d-living.jpg" alt="3D view of the living and dining area with slatted media wall"><figcaption>3D view: living &amp; dining</figcaption></figure>
+      <figure><img loading="lazy" src="images/design/hoboken-bedroom-board.jpg" alt="Bedroom design board with custom sunburst headboard and textiles"><figcaption>Bedroom board: custom sunburst headboard</figcaption></figure>
+    </div>
+    <div class="hob-lbl">After</div>
+    <div class="gal hob-row c4">
+      <figure><img loading="lazy" src="images/design/hoboken-after-kitchen.jpg" alt="Redesigned Hoboken loft kitchen with black cabinetry and stone island"><figcaption>Kitchen</figcaption></figure>
+      <figure><img loading="lazy" src="images/design/hoboken-bath.jpg" alt="Hoboken loft bathroom with backlit round mirror, chevron marble and floating white vanity"><figcaption>Bath</figcaption></figure>
+      <figure><img loading="lazy" src="images/design/hoboken-shower.jpg" alt="Black-framed glass shower with Carrara marble subway tile"><figcaption>Shower</figcaption></figure>
+      <figure><img loading="lazy" src="images/design/hoboken-entry.jpg" alt="Entry with gold sunburst mirror over a glass and brass console"><figcaption>Entry</figcaption></figure>
     </div>
   </div>
   <div class="eyebrow plans-lbl rv" style="text-align:center;margin-top:5rem">Plans, Models &amp; Specs</div>
