@@ -261,6 +261,11 @@ footer .eyebrow{display:block;margin-bottom:.8rem}
 .gal.ver-wide img{width:100%;height:auto;display:block}
 .gal.ver-wide figcaption{background:var(--ink);color:var(--text);font-size:.8rem;letter-spacing:.06em;padding:.6rem .8rem}
 @media(max-width:700px){.ver-pair.r43{grid-template-columns:1fr}}
+.gal.ver-grid.par-grid{grid-template-columns:repeat(6,minmax(0,1fr))}
+.gal.par-grid figure{grid-column:span 2}
+.gal.par-grid figure:first-child{grid-column:span 4;grid-row:span 2}.gal.par-grid figure:first-child img{aspect-ratio:auto;flex:1;height:100%;min-height:0}
+.gal.par-grid figure:nth-child(4),.gal.par-grid figure:nth-child(5){grid-column:span 3}
+@media(max-width:760px){.gal.ver-grid.par-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.gal.par-grid figure,.gal.par-grid figure:nth-child(4),.gal.par-grid figure:nth-child(5){grid-column:auto}.gal.par-grid figure:first-child{grid-column:1/3;grid-row:auto}.gal.par-grid figure:first-child img{aspect-ratio:3/2}}
 </style>
 </head>
 <body>
@@ -376,6 +381,22 @@ footer .eyebrow{display:block;margin-bottom:.8rem}
     <figure><span class="vb-tag gold">After</span><img loading="lazy" src="images/vacant/englewood-after.jpg" alt="Same vaulted great room after vacant staging with boucle seating and velvet sofa, Englewood Cliffs NJ"></figure>
   </div>
   <div class="gal ver-wide"><figure><img loading="lazy" src="images/vacant/englewood-after-2.jpg" alt="Staged great room with fireplace and wall of windows, Englewood Cliffs NJ"><figcaption>Great room · staged</figcaption></figure></div>
+</div>
+
+<section class="res-head rv" id="paramus">
+  <div class="eyebrow">Featured Vacant Staging</div>
+  <h2 class="display">Paramus, NJ</h2>
+  <hr class="rule">
+  <p>Modern new construction with dramatic finishes: a black marble fireplace wall, deep green and charcoal paneling. We staged it in white, grey and marble so every bold surface had room to read.</p>
+</section>
+<div class="ver-wrap rv">
+  <div class="gal ver-grid par-grid">
+    <figure><img loading="lazy" src="images/vacant/paramus-great-room.jpg" alt="Open great room with black marble fireplace wall and white sectional, vacant staging in Paramus NJ"><figcaption>Great room</figcaption></figure>
+    <figure><img loading="lazy" src="images/vacant/paramus-sitting-room.jpg" alt="Sitting room with deep green paneled walls, white sofa and marble cube table, vacant staging in Paramus NJ"><figcaption>Sitting room</figcaption></figure>
+    <figure><img loading="lazy" src="images/vacant/paramus-fireplace.jpg" alt="Black and white marble fireplace wall with lucite table and jute rug, vacant staging in Paramus NJ"><figcaption>Fireplace wall</figcaption></figure>
+    <figure><img loading="lazy" src="images/vacant/paramus-dining.jpg" alt="Dining room with charcoal geometric accent wall and sputnik chandelier, vacant staging in Paramus NJ"><figcaption>Dining room</figcaption></figure>
+    <figure><img loading="lazy" src="images/vacant/paramus-bedroom.jpg" alt="Primary bedroom with tufted headboard and velvet bench, vacant staging in Paramus NJ"><figcaption>Primary bedroom</figcaption></figure>
+  </div>
 </div>
 </div>
 
