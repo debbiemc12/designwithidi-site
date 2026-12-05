@@ -8,4 +8,10 @@
     <image:image><image:loc>https://idistaging.com/images/vaccaro-drive.jpg</image:loc></image:image>
     <image:image><image:loc>https://idistaging.com/images/surrey-lane.jpg</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://idistaging.com/occupied-staging</loc>
+    <lastmod>2026-12-04</lastmod>
+    <image:image><image:loc>https://idistaging.com/images/occupied/ridgewood-westend-main.jpg</image:loc></image:image>
+    <image:image><image:loc>https://idistaging.com/images/occupied/westfield-main.jpg</image:loc></image:image>
+  </url>
 </urlset>
