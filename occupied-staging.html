@@ -258,9 +258,10 @@ footer .eyebrow{display:block;margin-bottom:.8rem}
 .gal.vac-more img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
 .gal.vac-more figcaption{background:var(--ink);color:var(--text);font-size:.8rem;letter-spacing:.06em;padding:.6rem .8rem}
 @media(max-width:760px){.gal.vac-more{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
-.gal.sp-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:2.4rem;text-align:left}
-.gal.sp-grid figure{margin:0;border:2px solid var(--gold)}
-.gal.sp-grid img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
+.gal.sp-grid{display:grid;grid-template-columns:minmax(0,2.3fr) minmax(0,1fr);gap:14px;margin-top:2.4rem;text-align:left}
+.gal.sp-grid figure{margin:0;border:2px solid var(--gold);display:flex;flex-direction:column}
+.gal.sp-grid img{width:100%;flex:1;min-height:0;height:100%;object-fit:cover;display:block}
+@media(max-width:700px){.gal.sp-grid{grid-template-columns:1fr}.gal.sp-grid figure:last-child img{aspect-ratio:4/5}}
 .gal.sp-grid figcaption{background:var(--ink);color:var(--text);font-size:.8rem;letter-spacing:.06em;padding:.6rem .8rem}
 </style>
 </head>
