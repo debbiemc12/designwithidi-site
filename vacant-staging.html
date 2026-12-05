@@ -277,6 +277,11 @@ footer .eyebrow{display:block;margin-bottom:.8rem}
 .usr-txt p{color:var(--text);margin-top:1.2rem}
 .usr-agent{font-size:.8rem;letter-spacing:.08em;color:var(--gold)!important}
 @media(max-width:700px){.usr{grid-template-columns:1fr;gap:1.6rem}}
+.gal.usr-more{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:2rem;text-align:left}
+.gal.usr-more figure{margin:0;border:2px solid var(--gold)}
+.gal.usr-more img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.gal.usr-more figcaption{background:var(--ink);color:var(--text);font-size:.8rem;letter-spacing:.06em;padding:.6rem .8rem}
+@media(max-width:760px){.gal.usr-more{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -418,12 +423,18 @@ footer .eyebrow{display:block;margin-bottom:.8rem}
 </section>
 <div class="ver-wrap rv">
   <div class="usr">
-    <figure><img loading="lazy" src="images/vacant/usr-vignette.jpg" alt="Earthenware vessel with bamboo against black paneled wall, 40 Shadow Road, Upper Saddle River NJ"></figure>
+    <figure><img loading="lazy" src="images/vacant/usr-great-room.jpg" alt="Two-story great room with black marble fireplace and white sectional, 40 Shadow Road, Upper Saddle River NJ"></figure>
     <div class="usr-txt">
       <div class="usr-stat"><b>35</b><span>days on market</span></div>
       <p>A modern transitional new build of nearly 5,800 square feet, staged in warm neutrals, plush texture and organic accents against black paneling and walls of glass. Sold January 2025.</p>
       <p class="usr-agent">Listed by Joe Blazejewski · Coldwell Banker</p>
     </div>
+  </div>
+  <div class="gal usr-more">
+    <figure><img loading="lazy" src="images/vacant/usr-living.jpg" alt="Living room with white sofa, shag rug and ring chandelier, 40 Shadow Road, Upper Saddle River NJ"><figcaption>Living room · final touches</figcaption></figure>
+    <figure><img loading="lazy" src="images/vacant/usr-kitchen.jpg" alt="Kitchen with black cabinetry, lit glass uppers and marble island, 40 Shadow Road, Upper Saddle River NJ"><figcaption>Kitchen</figcaption></figure>
+    <figure><img loading="lazy" src="images/vacant/usr-buffet.jpg" alt="Buffet with lit glass cabinets and styled counter, 40 Shadow Road, Upper Saddle River NJ"><figcaption>Butler&#39;s buffet</figcaption></figure>
+    <figure><img loading="lazy" src="images/vacant/usr-vignette.jpg" alt="Earthenware vessel with bamboo against black paneling, 40 Shadow Road, Upper Saddle River NJ"><figcaption>Vignette</figcaption></figure>
   </div>
 </div>
 
