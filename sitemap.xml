@@ -14,4 +14,8 @@
     <image:image><image:loc>https://idistaging.com/images/occupied/ridgewood-westend-main.jpg</image:loc></image:image>
     <image:image><image:loc>https://idistaging.com/images/occupied/westfield-main.jpg</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://idistaging.com/vacant-staging</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
 </urlset>
