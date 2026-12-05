@@ -265,9 +265,9 @@ footer .eyebrow{display:block;margin-bottom:.8rem}
 .gal.hob-row.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
 .gal.hob-row figure{margin:0;border:2px solid var(--gold)}
 .gal.hob-row img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
-.gal.hob-row.c4:last-of-type img{aspect-ratio:3/4}
+.gal.hob-row.tall img{aspect-ratio:3/4}
 .gal.hob-row figcaption{background:var(--ink);color:var(--text);font-size:.8rem;letter-spacing:.06em;padding:.6rem .8rem;text-align:left}
-@media(max-width:760px){.gal.hob-row.c4,.gal.hob-row.c3{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.gal.hob-row.c3 figure:last-child{grid-column:1/3}}
+@media(max-width:760px){.gal.hob-row.c4,.gal.hob-row.c3{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.gal.hob-row.c3 figure:last-child{grid-column:1/3}.gal.hob-row.c3:not(.tall) figure:last-child img{aspect-ratio:16/10}}
 </style>
 </head>
 <body>
@@ -338,11 +338,16 @@ footer .eyebrow{display:block;margin-bottom:.8rem}
       <figure><img loading="lazy" src="images/design/hoboken-bedroom-board.jpg" alt="Bedroom design board with custom sunburst headboard and textiles"><figcaption>Bedroom board: custom sunburst headboard</figcaption></figure>
     </div>
     <div class="hob-lbl">After</div>
-    <div class="gal hob-row c4">
+    <div class="gal hob-row c4 tall">
+      <figure><img loading="lazy" src="images/design/hoboken-after-living.jpg" alt="Redesigned Hoboken loft living room with black beams, sputnik chandeliers and grey sectional"><figcaption>Living room</figcaption></figure>
+      <figure><img loading="lazy" src="images/design/hoboken-after-bedroom.jpg" alt="Hoboken loft bedroom with black canopy bed, custom sunburst headboard and crystal chandelier"><figcaption>Bedroom: custom sunburst headboard</figcaption></figure>
       <figure><img loading="lazy" src="images/design/hoboken-after-kitchen.jpg" alt="Redesigned Hoboken loft kitchen with black cabinetry and stone island"><figcaption>Kitchen</figcaption></figure>
-      <figure><img loading="lazy" src="images/design/hoboken-bath.jpg" alt="Hoboken loft bathroom with backlit round mirror, chevron marble and floating white vanity"><figcaption>Bath</figcaption></figure>
-      <figure><img loading="lazy" src="images/design/hoboken-shower.jpg" alt="Black-framed glass shower with Carrara marble subway tile"><figcaption>Shower</figcaption></figure>
       <figure><img loading="lazy" src="images/design/hoboken-entry.jpg" alt="Entry with gold sunburst mirror over a glass and brass console"><figcaption>Entry</figcaption></figure>
+    </div>
+    <div class="gal hob-row c3 tall">
+      <figure><img loading="lazy" src="images/design/hoboken-primary-bath.jpg" alt="Primary bath with marble flower mosaic walls and black marble vanity"><figcaption>Primary bath: marble mosaic walls</figcaption></figure>
+      <figure><img loading="lazy" src="images/design/hoboken-bath.jpg" alt="Hoboken loft bathroom with backlit round mirror, chevron marble and floating white vanity"><figcaption>Guest bath</figcaption></figure>
+      <figure><img loading="lazy" src="images/design/hoboken-shower.jpg" alt="Black-framed glass shower with Carrara marble subway tile"><figcaption>Shower</figcaption></figure>
     </div>
   </div>
   <div class="eyebrow plans-lbl rv" style="text-align:center;margin-top:5rem">Plans, Models &amp; Specs</div>
