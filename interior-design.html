@@ -245,6 +245,13 @@ footer .eyebrow{display:block;margin-bottom:.8rem}
 .svcs p{margin-top:.6rem;color:var(--text);font-size:.98rem}
 @media(max-width:900px){.svcs{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 @media(max-width:520px){.svcs{grid-template-columns:minmax(0,1fr)}}
+.port{max-width:1240px;margin:0 auto;padding:6rem clamp(1.25rem,4vw,3rem) 0}
+.port h2{font-size:clamp(2.2rem,5.5vw,4rem);margin-top:1.4rem}
+.port .port-sub{max-width:640px;margin:0 auto;color:var(--text);font-size:1.05rem}
+.gal.port-grid{display:block;columns:3 300px;column-gap:14px;margin-top:3rem}
+.gal.port-grid figure{break-inside:avoid;margin:0 0 14px;background:#fff;border:2px solid var(--gold)}
+.gal.port-grid img{height:auto}
+.gal.port-grid figcaption{background:var(--ink);color:var(--text);font-size:.82rem;letter-spacing:.06em;padding:.7rem .9rem}
 </style>
 </head>
 <body>
@@ -252,7 +259,7 @@ footer .eyebrow{display:block;margin-bottom:.8rem}
 <header class="bar">
   <a class="brand" href="/">IDI <span>·</span> Staging &amp; Design</a>
   <nav>
-    <a href="#services-d">Services</a>
+    <a href="#portfolio">Portfolio</a>
     <a href="/occupied-staging">Occupied Staging</a>
     <a href="/vacant-staging">Vacant Staging</a>
     <a class="cta" href="#quick-connect">Quick Connect</a>
@@ -288,6 +295,23 @@ footer .eyebrow{display:block;margin-bottom:.8rem}
     <li><b>SDP Certified</b><span>Staging certification from the Society of Decorating Professionals.</span></li>
     <li><b>RESA 2026</b><span>Named among the Most Influential People in Real Estate Staging.</span></li>
   </ul>
+</section>
+
+<section class="port" id="portfolio">
+  <div class="head rv" style="text-align:center">
+    <div class="eyebrow">From Plan to Finish</div>
+    <h2 class="display">Design Portfolio</h2>
+    <hr class="rule">
+    <p class="port-sub">Every project is drawn to scale first: floor plans, 3D models, elevations and finish schedules, before a single piece is ordered.</p>
+  </div>
+  <div class="gal port-grid rv">
+    <figure><img loading="lazy" src="images/design/3d-kitchen-dining.jpg" alt="3D model: kitchen and dining with custom millwork"><figcaption>Kitchen &amp; dining, modeled in 3D</figcaption></figure>
+    <figure><img loading="lazy" src="images/design/3d-apartment-plan.jpg" alt="3D floor plan of a full apartment furnished to scale"><figcaption>Full-residence furniture plan</figcaption></figure>
+    <figure><img loading="lazy" src="images/design/kitchen-living-plan.jpg" alt="Main floor plan with custom kitchen island"><figcaption>Main floor with custom kitchen island</figcaption></figure>
+    <figure><img loading="lazy" src="images/design/primary-suite-plan.jpg" alt="Primary suite plan with closets and bath"><figcaption>Primary suite redesign, 654 sq ft</figcaption></figure>
+    <figure><img loading="lazy" src="images/design/bath-spec-board.jpg" alt="Primary bath finish board with custom vanity elevation"><figcaption>Primary bath: finishes &amp; custom vanity</figcaption></figure>
+    <figure><img loading="lazy" src="images/design/tile-schedule.jpg" alt="Tiling schedule for ensuites"><figcaption>Finish schedule for a new-construction development</figcaption></figure>
+  </div>
 </section>
 
 <section class="about" id="services-d">
