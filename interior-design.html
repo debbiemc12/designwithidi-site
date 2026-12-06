@@ -428,5 +428,24 @@ footer .eyebrow{display:block;margin-bottom:.8rem}
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer"><button aria-label="Close">×</button><img alt=""></div>
 
 
+<script>
+(function(){
+  var els=[].slice.call(document.querySelectorAll('.rv'));
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});}
+  else{
+    var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}})},{rootMargin:'0px 0px -8% 0px',threshold:0.05});
+    els.forEach(function(e){io.observe(e)});
+  }
+  var lb=document.getElementById('lb');
+  if(lb){
+    var big=lb.querySelector('img');
+    document.querySelectorAll('.gal figure img').forEach(function(img){
+      img.parentNode.addEventListener('click',function(){big.src=img.currentSrc||img.src;big.alt=img.alt;lb.classList.add('open');});
+    });
+    lb.addEventListener('click',function(){lb.classList.remove('open');});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('open');});
+  }
+})();
+</script>
 </body>
 </html>
