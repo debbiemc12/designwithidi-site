@@ -254,13 +254,14 @@ img{display:block;max-width:100%}
 @media(max-width:820px){.proj-more.g3{grid-template-columns:1fr 1fr}}
 .ba{margin:calc(-1*clamp(28px,4vw,56px)) 0 clamp(64px,9vw,120px)}
 .ba>.kicker{margin-bottom:18px}
-.ba-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,28px)}
+.ba-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2vw,28px)}
 .ba-pair{display:grid;grid-template-columns:1fr 1fr;gap:6px}
 .ba-label{grid-column:1/-1;font:400 15px Jost,sans-serif;color:var(--mute);margin-bottom:4px}
 .ba figure{margin:0;position:relative;overflow:hidden}
 .ba img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;display:block}
 .ba figcaption{position:absolute;left:8px;bottom:8px;background:rgba(20,18,16,.6);color:#f5f2ec;font:400 11px/1 Jost,sans-serif;letter-spacing:.18em;text-transform:uppercase;padding:6px 8px}
-@media(max-width:820px){.ba-grid{grid-template-columns:1fr}}
+.ba.three .ba-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:820px){.ba-grid,.ba.three .ba-grid{grid-template-columns:1fr}}
 .proj-more+.proj-more{margin-top:calc(-1*clamp(52px,7.4vw,100px))}
 @media(max-width:820px){.proj-more.r3{grid-template-columns:1fr 1fr}}
 .proj .press a{color:inherit;text-decoration:underline;text-underline-offset:3px}
@@ -302,6 +303,7 @@ img{display:block;max-width:100%}
           <div class="ba-pair"><div class="ba-label">Foyer</div><figure><picture><source type="image/webp" srcset="images/glass-house-foyer-before.webp"><img src="images/glass-house-foyer-before.jpg" alt="Foyer at The Glass House, Smoke Rise, before staging by IDI" width="900" height="900" loading="lazy" decoding="async"></picture><figcaption>Before</figcaption></figure><figure><picture><source type="image/webp" srcset="images/glass-house-foyer-after.webp"><img src="images/glass-house-foyer-after.jpg" alt="Foyer at The Glass House, Smoke Rise, after staging by IDI" width="900" height="900" loading="lazy" decoding="async"></picture><figcaption>After</figcaption></figure></div>
           <div class="ba-pair"><div class="ba-label">Great room</div><figure><picture><source type="image/webp" srcset="images/glass-house-dining-before.webp"><img src="images/glass-house-dining-before.jpg" alt="Great room at The Glass House, Smoke Rise, before staging by IDI" width="900" height="900" loading="lazy" decoding="async"></picture><figcaption>Before</figcaption></figure><figure><picture><source type="image/webp" srcset="images/glass-house-dining-after.webp"><img src="images/glass-house-dining-after.jpg" alt="Great room at The Glass House, Smoke Rise, after staging by IDI" width="900" height="900" loading="lazy" decoding="async"></picture><figcaption>After</figcaption></figure></div>
           <div class="ba-pair"><div class="ba-label">Fireplace</div><figure><picture><source type="image/webp" srcset="images/glass-house-fireplace-before.webp"><img src="images/glass-house-fireplace-before.jpg" alt="Fireplace at The Glass House, Smoke Rise, before staging by IDI" width="900" height="900" loading="lazy" decoding="async"></picture><figcaption>Before</figcaption></figure><figure><picture><source type="image/webp" srcset="images/glass-house-fireplace-after.webp"><img src="images/glass-house-fireplace-after.jpg" alt="Fireplace at The Glass House, Smoke Rise, after staging by IDI" width="900" height="900" loading="lazy" decoding="async"></picture><figcaption>After</figcaption></figure></div>
+          <div class="ba-pair"><div class="ba-label">Family room</div><figure><picture><source type="image/webp" srcset="images/glass-house-family-room-before.webp"><img src="images/glass-house-family-room-before.jpg" alt="Family room built-ins at The Glass House, Smoke Rise, before staging by IDI" width="900" height="900" loading="lazy" decoding="async"></picture><figcaption>Before</figcaption></figure><figure><picture><source type="image/webp" srcset="images/glass-house-family-room-after.webp"><img src="images/glass-house-family-room-after.jpg" alt="Family room built-ins at The Glass House, Smoke Rise, after staging by IDI" width="724" height="724" loading="lazy" decoding="async"></picture><figcaption>After</figcaption></figure></div>
         </div>
       </div>
       <article class="proj">
@@ -346,6 +348,14 @@ img{display:block;max-width:100%}
       <div class="proj-more r2">
         <figure><picture><source type="image/webp" srcset="images/surrey-lane-primary-bedroom.webp"><img src="images/surrey-lane-primary-bedroom.jpg" alt="Staged primary bedroom with gray upholstered bed and brass chandelier at 725 Surrey Lane, Franklin Lakes NJ, staged by IDI" width="954" height="530" loading="lazy" decoding="async"></picture></figure>
         <figure><picture><source type="image/webp" srcset="images/surrey-lane-closet.webp"><img src="images/surrey-lane-closet.jpg" alt="Styled walk-in closet with marble-topped island and crystal chandelier at 725 Surrey Lane, Franklin Lakes NJ, staged by IDI" width="954" height="530" loading="lazy" decoding="async"></picture></figure>
+      </div>
+      <div class="ba three" aria-label="Before and after staging at 725 Surrey Lane">
+        <div class="kicker">Before &amp; after · 725 Surrey Lane</div>
+        <div class="ba-grid">
+          <div class="ba-pair"><div class="ba-label">Dining room</div><figure><picture><source type="image/webp" srcset="images/surrey-lane-dining-before.webp"><img src="images/surrey-lane-dining-before.jpg" alt="Dining room at 725 Surrey Lane, Franklin Lakes NJ, before staging by IDI" width="768" height="768" loading="lazy" decoding="async"></picture><figcaption>Before</figcaption></figure><figure><picture><source type="image/webp" srcset="images/surrey-lane-dining-after.webp"><img src="images/surrey-lane-dining-after.jpg" alt="Dining room at 725 Surrey Lane, Franklin Lakes NJ, after staging by IDI" width="553" height="553" loading="lazy" decoding="async"></picture><figcaption>After</figcaption></figure></div>
+          <div class="ba-pair"><div class="ba-label">Study</div><figure><picture><source type="image/webp" srcset="images/surrey-lane-study-before.webp"><img src="images/surrey-lane-study-before.jpg" alt="Study at 725 Surrey Lane, Franklin Lakes NJ, before staging by IDI" width="768" height="768" loading="lazy" decoding="async"></picture><figcaption>Before</figcaption></figure><figure><picture><source type="image/webp" srcset="images/surrey-lane-study-after.webp"><img src="images/surrey-lane-study-after.jpg" alt="Study at 725 Surrey Lane, Franklin Lakes NJ, after staging by IDI" width="768" height="768" loading="lazy" decoding="async"></picture><figcaption>After</figcaption></figure></div>
+          <div class="ba-pair"><div class="ba-label">Walk-in closet</div><figure><picture><source type="image/webp" srcset="images/surrey-lane-closet-before.webp"><img src="images/surrey-lane-closet-before.jpg" alt="Walk-in closet at 725 Surrey Lane, Franklin Lakes NJ, before staging by IDI" width="768" height="768" loading="lazy" decoding="async"></picture><figcaption>Before</figcaption></figure><figure><picture><source type="image/webp" srcset="images/surrey-lane-closet-after.webp"><img src="images/surrey-lane-closet-after.jpg" alt="Walk-in closet at 725 Surrey Lane, Franklin Lakes NJ, after staging by IDI" width="528" height="528" loading="lazy" decoding="async"></picture><figcaption>After</figcaption></figure></div>
+        </div>
       </div>
     </div>
     <div style="text-align:center"><a class="btn" href="IDI-Portfolio-2026.pdf" target="_blank" rel="noopener">View the full portfolio (PDF)</a></div>
