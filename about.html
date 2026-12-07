@@ -198,6 +198,11 @@ img{display:block;max-width:100%}
 .agents li{padding:20px 0;border-bottom:1px solid var(--line)}
 .agents li h3{font-size:clamp(22px,2.2vw,26px);margin-bottom:6px}
 .agents li p{margin:0;color:var(--mute)}
+.agents .pkgs{margin-top:28px;padding-top:22px;border-top:1px solid var(--line)}
+.agents .pkg{display:flex;flex-direction:column;padding:12px 0;border-bottom:1px solid var(--line)}
+.agents .pkg b{font:400 clamp(26px,2.8vw,32px)/1.1 "Cormorant Garamond",Georgia,serif}
+.agents .pkg span{color:var(--mute);font-size:15px}
+.agents .pkgs .note{margin:12px 0 0;font-size:14px;color:var(--mute)}
 .agents .offer{margin-top:28px;padding:26px 28px;background:var(--deep);color:#f5f2ec}
 .agents .offer .kicker{color:#cfc8bc}
 .agents .offer p{margin:10px 0 0;font:400 clamp(22px,2.4vw,28px)/1.25 "Cormorant Garamond",Georgia,serif}
@@ -213,6 +218,12 @@ img{display:block;max-width:100%}
       <div class="actions">
         <a class="btn" href="tel:+12014580028">Call 201.458.0028</a>
         <a class="btn" href="sms:+12014580028">Text the address</a>
+      </div>
+      <div class="pkgs">
+        <div class="kicker">Packages</div>
+        <div class="pkg"><b>From $3,400</b><span>Occupied homes: accessory and light furnishing packages</span></div>
+        <div class="pkg"><b>From $5,000</b><span>Vacant staging: four-room apartment package</span></div>
+        <p class="note">Larger homes and luxury estates are quoted after a walkthrough.</p>
       </div>
       <div class="offer">
         <div class="kicker">Winter special</div>
