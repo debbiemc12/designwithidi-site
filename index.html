@@ -245,6 +245,11 @@ img{display:block;max-width:100%}
 .proj-more{display:grid;grid-template-columns:9fr 16fr;gap:clamp(12px,1.6vw,20px);margin:calc(-1*clamp(40px,6vw,84px)) 0 clamp(64px,9vw,120px)}
 .proj-more figure{margin:0;overflow:hidden}
 .proj-more img{width:100%;height:auto;display:block}
+.proj-more.r3{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:0}
+.proj-more.r2{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:0}
+.proj-more.r3 img,.proj-more.r2 img{aspect-ratio:16/9;object-fit:cover}
+.proj-more+.proj-more{margin-top:calc(-1*clamp(52px,7.4vw,100px))}
+@media(max-width:820px){.proj-more.r3{grid-template-columns:1fr 1fr}}
 .proj .press a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 .proj .press a:hover{color:var(--ink,#000)}
 @media(max-width:820px){.proj,.proj:nth-child(even){grid-template-columns:1fr}.proj:nth-child(even) figure{order:0}}
@@ -296,6 +301,15 @@ img{display:block;max-width:100%}
       <div class="proj-more" aria-label="More rooms staged at 725 Surrey Lane, Franklin Lakes">
         <figure><picture><source type="image/webp" srcset="images/surrey-lane-study-768.webp 768w"><img src="images/surrey-lane-study.jpg" alt="Staged study with brass waterfall desk, heron print and nailhead chair at 725 Surrey Lane, Franklin Lakes NJ" width="768" height="1024" loading="lazy" decoding="async"></picture></figure>
         <figure><picture><source type="image/webp" srcset="images/surrey-lane-powder-900.webp 900w, images/surrey-lane-powder-1800.webp 1800w" sizes="(max-width:820px) 60vw, 55vw"><img src="images/surrey-lane-powder.jpg" alt="Styled marble vanity with brass pendants and octagonal mirror at 725 Surrey Lane, Franklin Lakes NJ" width="1800" height="1350" loading="lazy" decoding="async"></picture></figure>
+      </div>
+      <div class="proj-more r3">
+        <figure><picture><source type="image/webp" srcset="images/surrey-lane-wine-lounge.webp"><img src="images/surrey-lane-wine-lounge.jpg" alt="Staged lounge with glass wine wall, white sofa and cowhide rug at 725 Surrey Lane, Franklin Lakes NJ, staged by IDI" width="954" height="530" loading="lazy" decoding="async"></picture></figure>
+        <figure><picture><source type="image/webp" srcset="images/surrey-lane-kitchen-detail.webp"><img src="images/surrey-lane-kitchen-detail.jpg" alt="Styled Calacatta marble island with brass faucet and diamond backsplash at 725 Surrey Lane, Franklin Lakes NJ, staged by IDI" width="954" height="530" loading="lazy" decoding="async"></picture></figure>
+        <figure><picture><source type="image/webp" srcset="images/surrey-lane-dining.webp"><img src="images/surrey-lane-dining.jpg" alt="Staged dining room with farmhouse table, nailhead chairs and crystal chandelier at 725 Surrey Lane, Franklin Lakes NJ, staged by IDI" width="954" height="530" loading="lazy" decoding="async"></picture></figure>
+      </div>
+      <div class="proj-more r2">
+        <figure><picture><source type="image/webp" srcset="images/surrey-lane-primary-bedroom.webp"><img src="images/surrey-lane-primary-bedroom.jpg" alt="Staged primary bedroom with gray upholstered bed and brass chandelier at 725 Surrey Lane, Franklin Lakes NJ, staged by IDI" width="954" height="530" loading="lazy" decoding="async"></picture></figure>
+        <figure><picture><source type="image/webp" srcset="images/surrey-lane-closet.webp"><img src="images/surrey-lane-closet.jpg" alt="Styled walk-in closet with marble-topped island and crystal chandelier at 725 Surrey Lane, Franklin Lakes NJ, staged by IDI" width="954" height="530" loading="lazy" decoding="async"></picture></figure>
       </div>
     </div>
     <div style="text-align:center"><a class="btn" href="IDI-Portfolio-2026.pdf" target="_blank" rel="noopener">View the full portfolio (PDF)</a></div>
