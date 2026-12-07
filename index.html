@@ -137,9 +137,8 @@ img{display:block;max-width:100%}
   </div>
   <div class="panel" id="navpanel">
     <ul class="wrap" style="height:auto;display:grid">
-      <li><a href="#designer">About</a></li>
-      <li><a href="#services">Services</a></li>
-      <li><a href="#agents">For Agents</a></li>
+      <li><a href="/about">About</a></li>
+      <li><a href="/about#agents">For Agents</a></li>
       <li><a href="/occupied-staging">Occupied Staging</a></li>
       <li><a href="/vacant-staging">Vacant Staging</a></li>
       <li><a href="/interior-design">Interior Design</a></li>
@@ -223,83 +222,13 @@ img{display:block;max-width:100%}
       <div class="kicker">The Designer · Founder</div>
       <h2>Deborah McAuley</h2>
       <blockquote>“A home doesn’t sell on square footage. It sells on how it feels the moment someone walks through the door.”</blockquote>
-      <p>Deborah McAuley began her career with a staging certification from the Society of Decorating Professionals and founded IDI in 2014. For over 10 years she has staged luxury residences throughout Bergen and Morris Counties and New York City, and today IDI is known across Northern New Jersey and New York City for luxury and occupied staging, interiors, and furnishing significant homes for sale or lease.</p>
-      <p>A former Ethan Allen designer, her background includes Bachelor of Fine Arts studies at Berkeley College and training in AutoCAD, Revit and Chief Architect for 2D and 3D modeling, along with hand drafting, sketching and rendering, so every room is planned to scale before a single piece arrives.</p>
-      <p>A traveler to more than 20 countries, Deborah draws inspiration from museums and architecture abroad, bringing that eye for proportion, light and material home to every room she stages.</p>
-      <p>Her work brings a quiet confidence to every room, alongside homeowners, builders and real estate teams. Her approach is considered, architectural, and grounded in how a home feels the moment someone walks through the door.</p>
-      <div class="cta-row"><a class="btn" href="#contact">Work with Deborah</a><a class="btn" href="#portfolio">View portfolio</a></div>
+      <p class="lead-p">Deborah knows, intuitively and through years in the business, what it takes to bring a home its maximum value, as her results show. Buyers and homeowners are excited by how transformative our staging is. We are the best-kept secret in Northern New Jersey.</p>
+      <div class="cta-row"><a class="btn" href="/about">About Deborah</a><a class="btn" href="/about#agents">For agents</a><a class="btn" href="#portfolio">View portfolio</a></div>
     </div>
   </div>
 </section>
 
-<style>
-.services{background:var(--paper);border-block:1px solid var(--line);padding:clamp(64px,8vw,110px) 0}
-.services .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px;margin-bottom:48px}
-.services .head p{max-width:46ch;margin:0;color:var(--mute)}
-.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid var(--line)}
-.svc div{padding:30px 26px 10px 0}
-.svc div+div{padding-left:26px;border-left:1px solid var(--line)}
-.svc h3{font-size:27px;margin-bottom:12px}
-.svc p{margin:0;font-size:16px;color:var(--mute)}
-@media(max-width:900px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}.svc div:nth-child(3){padding-left:0;border-left:0}.svc div:nth-child(n+3){border-top:1px solid var(--line)}}
-@media(max-width:560px){.svc{grid-template-columns:1fr}.svc div,.svc div+div{padding:24px 0 8px;border-left:0}.svc div+div{border-top:1px solid var(--line)}}
-</style>
-<section class="services" id="services">
-  <div class="wrap">
-    <div class="head">
-      <div><div class="kicker">Services</div><h2 style="margin-top:14px">Home staging &amp; interiors</h2></div>
-      <p>For homeowners, builders and real estate teams preparing significant homes for sale or lease.</p>
-    </div>
-    <div class="svc">
-      <div><h3><a href="/vacant-staging">Luxury staging</a></h3><p>Vacant homes furnished and styled so the architecture and craftsmanship lead.</p></div>
-      <div><h3><a href="/occupied-staging">Occupied staging</a></h3><p>Lived-in homes edited, refined and styled with what you own, plus select pieces.</p></div>
-      <div><h3><a href="/interior-design">Interiors</a></h3><p>Interior selections, including lighting and flooring, chosen with the finished home in mind.</p></div>
-      <div><h3>Furnishing</h3><p>Furniture planning and furnishing selections, inside and out, for sale or lease.</p></div>
-    </div>
-    <div class="cta-row"><a class="btn" href="/vacant-staging">Vacant staging</a><a class="btn" href="/occupied-staging">Occupied staging</a><a class="btn" href="/interior-design">Interior design</a><a class="btn" href="#contact">Book a walkthrough</a></div>
-  </div>
-</section>
 
-<style>
-.agents{padding:clamp(72px,10vw,130px) 0;background:var(--paper);border-block:1px solid var(--line)}
-.agents .grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(36px,6vw,90px);align-items:start}
-.agents h2{margin:14px 0 22px}
-.agents .lead{margin:0 0 28px;max-width:46ch}
-.agents ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-.agents li{padding:20px 0;border-bottom:1px solid var(--line)}
-.agents li h3{font-size:clamp(22px,2.2vw,26px);margin-bottom:6px}
-.agents li p{margin:0;color:var(--mute)}
-.agents .offer{margin-top:28px;padding:26px 28px;background:var(--deep);color:#f5f2ec}
-.agents .offer .kicker{color:#cfc8bc}
-.agents .offer p{margin:10px 0 0;font:400 clamp(22px,2.4vw,28px)/1.25 "Cormorant Garamond",Georgia,serif}
-.agents .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
-@media(max-width:820px){.agents .grid{grid-template-columns:1fr}}
-</style>
-<section class="agents" id="agents">
-  <div class="wrap grid">
-    <div>
-      <div class="kicker">For real estate agents</div>
-      <h2>Staging that makes your listing the one buyers remember</h2>
-      <p class="lead">IDI works alongside listing agents across Bergen, Morris and Essex Counties, from occupied homes to record-setting estates.</p>
-      <div class="actions">
-        <a class="btn" href="tel:+12014580028">Call 201.458.0028</a>
-        <a class="btn" href="sms:+12014580028">Text the address</a>
-      </div>
-      <div class="offer">
-        <div class="kicker">Winter special</div>
-        <p>Book by December 30 and receive one complimentary month of staging.</p>
-        <div class="kicker" style="margin-top:12px">Offer ends February 1, 2027</div>
-      </div>
-    </div>
-    <ul>
-      <li><h3>One-week turnaround</h3><p>From booking to a fully staged home in about a week, so your listing goes live on schedule.</p></li>
-      <li><h3>Quick walkthroughs</h3><p>Most vacant listings start with a 15–30 minute walkthrough.</p></li>
-      <li><h3>Occupied staging, done well</h3><p>Most stagers only work with vacant homes. IDI refines and styles lived-in homes with what the sellers own, plus select pieces.</p></li>
-      <li><h3>Written plans when you need them</h3><p>When a listing needs a detailed plan, Deborah prepares a written consultation report. She has written more than 500.</p></li>
-      <li><h3>Our own luxury inventory</h3><p>Pieces from Caracole, Four Hands, Bernhardt, Lee Industries and Vanguard, chosen for each home.</p></li>
-    </ul>
-  </div>
-</section>
 
 <style>
 .work{padding:clamp(72px,10vw,140px) 0 clamp(40px,6vw,80px)}
@@ -503,7 +432,7 @@ img{display:block;max-width:100%}
         <figcaption>Jamie &amp; Jen Dunn · Moxie Twins Salon</figcaption>
       </figure>
     </div>
-    <div class="cta-row" style="justify-content:center"><a class="btn" href="#contact">Start your project</a><a class="btn" href="#agents">For agents</a></div>
+    <div class="cta-row" style="justify-content:center"><a class="btn" href="#contact">Start your project</a><a class="btn" href="/about#agents">For agents</a></div>
   </div>
 </section>
 
