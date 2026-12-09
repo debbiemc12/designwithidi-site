@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://idistaging.com/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <image:image><image:loc>https://idistaging.com/images/glass-house.jpg</image:loc></image:image>
     <image:image><image:loc>https://idistaging.com/images/campbell-road.jpg</image:loc></image:image>
     <image:image><image:loc>https://idistaging.com/images/vaccaro-drive.jpg</image:loc></image:image>
@@ -10,22 +10,46 @@
   </url>
   <url>
     <loc>https://idistaging.com/about</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <image:image><image:loc>https://idistaging.com/images/deborah-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://idistaging.com/occupied-staging</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <image:image><image:loc>https://idistaging.com/images/occupied/ridgewood-westend-main.jpg</image:loc></image:image>
     <image:image><image:loc>https://idistaging.com/images/occupied/westfield-main.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://idistaging.com/vacant-staging</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <image:image><image:loc>https://idistaging.com/images/vacant/alpine-living.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://idistaging.com/interior-design</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://idistaging.com/home-staging-ridgewood-nj</loc>
+    <lastmod>2026-12-08</lastmod>
+    <image:image><image:loc>https://idistaging.com/images/occupied/ridgewood-westend-main.jpg</image:loc></image:image>
+    <image:image><image:loc>https://idistaging.com/images/occupied/ridgewood-laurel-main.jpg</image:loc></image:image>
+    <image:image><image:loc>https://idistaging.com/images/occupied/ridgewood-phelps-main.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://idistaging.com/home-staging-nyc</loc>
+    <lastmod>2026-12-08</lastmod>
+    <image:image><image:loc>https://idistaging.com/images/occupied/ues-living-dining.jpg</image:loc></image:image>
+    <image:image><image:loc>https://idistaging.com/images/occupied/nyc-living-after.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://idistaging.com/home-staging-smoke-rise-kinnelon-nj</loc>
+    <lastmod>2026-12-08</lastmod>
+    <image:image><image:loc>https://idistaging.com/images/glass-house.jpg</image:loc></image:image>
+    <image:image><image:loc>https://idistaging.com/images/glass-house-great-room.jpg</image:loc></image:image>
+    <image:image><image:loc>https://idistaging.com/images/glass-house-kitchen.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://idistaging.com/service-areas</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
 </urlset>
